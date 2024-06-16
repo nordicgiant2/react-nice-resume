@@ -1,14 +1,14 @@
 {
   "main": {
-    "name":"Aaron Wesolek",
-    "description":"I am an aspiring web development engineer.  If you would like to learn more about me, please check out this page and feel free to contact me",
-    "image":"Aaron.jpg",
-    "bio":"I am currently learning Full Stack Web Development from Lambda School.  I can develop web pages in HTML, CSS (css less) JavaScript, ReactJS, and NodeJS",
-    "contactmessage":"If you are interested in utilizing my skills for your website, learning more about my projects, or have any questions, please feel free to contact me here!",
-    "email": "maxwes13@gmail.com",
-    "phone": "517-290-0354",
-    "github":"https://github.com/maxwes13",
-    "project":"https://github.com/maxwes13/react-nice-resume",
+    "name":"Get Back To It Foundation",
+    "description":"Supporting our communities with resources for substance, mental health, domestic and sexual abuse. Referral required",
+    "image":"Me.jpg",
+    "bio":"We are a non-profit organization that provides help to the community through referrals.",
+    "contactmessage":"If you would like more information, please contact us at: gbtifoundation@gmail.com",
+    "email": "gbtifoundation@gmail.com",
+    "phone": "314-357-3187",
+    "github":"",
+    "project":"",
     "address":{
       "street":"",
       "city":"St. Louis",
@@ -18,8 +18,8 @@
     "website": "",
     "social":[
       {
-        "name":"linkedin",
-        "url":"https://www.linkedin.com/in/aaron-wesolek-48a7121b5/",
+        "name":"",
+        "url":"",
         "className":"fa fa-linkedin"
       },
       {
