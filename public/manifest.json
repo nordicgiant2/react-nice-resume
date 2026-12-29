@@ -1,15 +1,21 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "name": "Harsh Dubey — Backend & Systems Engineer",
+  "short_name": "Harsh Dubey",
+  "description": "Backend software engineering portfolio covering Java, Spring Boot, distributed systems, databases, Kafka, and AI agents.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0B0D10",
+  "background_color": "#0B0D10",
   "icons": [
     {
-      "src": "favicon.ico",
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
     }
-  ],
-  "start_url": "./index.html",
-  "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  ]
 }

@@ -1,0 +1,71 @@
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    color: var(--text-primary);
+  }
+
+  ::selection {
+    background-color: var(--accent-primary);
+    color: var(--bg-canvas);
+  }
+
+  /* Crisp, accessible focus rings everywhere — replaces legacy outline: 0 */
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle masked blueprint grid for hero canvas only */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(35, 42, 53, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 42, 53, 0.45) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 75% 70% at 65% 40%, #000 15%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 65% 40%, #000 15%, transparent 78%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/*
+ * Systems Lab design tokens — dark-first graphite & muted anodized amber.
+ * All colors are defined as CSS custom properties so a future light/paper theme
+ * can override :root[data-theme="light"] cleanly without refactoring components.
+ */
+:root {
+  --bg-canvas: #0b0d10;
+  --bg-surface: #11151b;
+  --bg-surface-2: #171c24;
+  --border-subtle: #232a35;
+  --border-strong: #333d4c;
+
+  --text-primary: #edf1f5;
+  --text-secondary: #9ba5b4;
+  --text-muted: #838e9e;
+
+  --accent-primary: #e09f3e;
+  --accent-primary-hover: #ebb055;
+  --accent-primary-soft: rgba(224, 159, 62, 0.12);
+
+  /* Semantic diagram signals — reserved strictly for flow meaning in schematics */
+  --signal-ok: #5ea37a;
+  --signal-async: #6c9bd2;
+}
+
+@theme {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-2: var(--bg-surface-2);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  --color-ink-primary: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+
+  --color-accent: var(--accent-primary);
+  --color-accent-hover: var(--accent-primary-hover);
+  --color-accent-soft: var(--accent-primary-soft);
+
+  --color-signal-ok: var(--signal-ok);
+  --color-signal-async: var(--signal-async);
+
+  --font-display: "Plus Jakarta Sans Variable", "Inter Variable", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter Variable", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-mechanical: cubic-bezier(0.22, 1, 0.36, 1);
+}
